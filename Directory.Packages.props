@@ -10,7 +10,7 @@
     <PackageVersion Include="Dapper" Version="2.1.100" />
     <PackageVersion Include="LoadingSpinner.WPF" Version="1.0.0" />
     <PackageVersion Include="Microsoft.CognitiveServices.Speech" Version="1.53.1" />
-    <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="11.0.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
